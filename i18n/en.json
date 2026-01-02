@@ -1,0 +1,15 @@
+{
+  "title": "Android Vector Converter",
+  "file_label": "Import XML File",
+  "file_placeholder": "Click to select XML file",
+  "xml_placeholder": "Paste code here, blur to preview...",
+  "width_label": "Output Width (px)",
+  "height_label": "Output Height (px)",
+  "color_label": "Color Customization",
+  "btn_reset": "Reset",
+  "btn_render": "Render Preview",
+  "btn_download": "Save PNG",
+  "error_xml": "XML Parsing Failed: Check your tags",
+  "error_invalid": "Invalid Android Vector File",
+  "status_done": "Render Complete"
+}
